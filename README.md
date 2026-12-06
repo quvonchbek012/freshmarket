@@ -1,4 +1,4 @@
-[README.en.md](https://github.com/user-attachments/files/34973796/README.en.md)
+[README.md](https://github.com/user-attachments/files/34973796/README.en.md)
 # FreshMarket — Online Grocery Store
 
 A modern, mobile-first e-commerce application built with **React (Vite) + Tailwind CSS + Lucide React + Framer Motion**.
