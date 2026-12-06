@@ -1,5 +1,6 @@
 [README.md](https://github.com/user-attachments/files/34973796/README.en.md)
 # FreshMarket — Online Grocery Store
+🔗 **Live Demo:** [freshmarket.netlify.app](https://thunderous-speculoos-03f95f.netlify.app/)
 
 A modern, mobile-first e-commerce application built with **React (Vite) + Tailwind CSS + Lucide React + Framer Motion**.
 The storefront defaults to **Uzbek**, with full **Russian** and **English** support; prices are shown in **so'm**.
