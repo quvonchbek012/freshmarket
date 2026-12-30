@@ -99,9 +99,9 @@ from `src/config/brand.js`. It can be changed in **Settings → Security**.
 ## Telegram setup
 
 ```bash
-cp .env.example .env
-# VITE_TELEGRAM_BOT_TOKEN=123456:ABC...
-# VITE_TELEGRAM_CHAT_ID=-1001234567890
+# Telegram Bot Integration
+VITE_TELEGRAM_BOT_TOKEN=your_bot_token_here
+VITE_TELEGRAM_CHAT_ID=your_chat_id_here
 ```
 
 Without a token, orders are not sent (demo mode) — the receipt shows this state and the order is still
